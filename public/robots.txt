@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Publish the sitemap line after the official domain is confirmed:
+# Sitemap: https://REPLACE-WITH-CONFIRMED-DOMAIN/sitemap.xml

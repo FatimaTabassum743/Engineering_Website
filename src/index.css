@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --color-navy: #10243a;
+  --color-midnight: #091827;
+  --color-ivory: #f7f7f4;
+  --color-gold: #e8a83e;
+  --color-mist: #e8edf1;
+  --color-charcoal: #303b47;
+  --color-ink: #243140;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-navy);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #e8a83e;
+  color: #091827;
+}
+
+img {
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid #e8a83e;
+  outline-offset: 3px;
+}
+
+.cutaway {
+  background-image:
+    linear-gradient(rgba(232, 237, 241, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 237, 241, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+  perspective: 1000px;
+}
+
+.cutaway::before {
+  content: "";
+  position: absolute;
+  inset: 12% 9% 10% 9%;
+  border: 1px solid rgba(232, 168, 62, 0.18);
+  transform: rotateX(2deg) rotateY(-4deg);
+  pointer-events: none;
+}
+
+.airflow {
+  background: repeating-linear-gradient(90deg, #e8a83e 0 6px, transparent 6px 16px);
+  box-shadow: 0 0 18px rgba(232, 168, 62, 0.25);
+  opacity: 0.7;
+  animation: airflow 2.2s linear infinite;
+}
+
+@keyframes airflow {
+  to { background-position: 32px 0; }
+}

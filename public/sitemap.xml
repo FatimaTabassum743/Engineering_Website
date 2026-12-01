@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace REPLACE-WITH-CONFIRMED-DOMAIN with the official domain before publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/about</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/solutions</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/solutions/vrf-vrv</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/solutions/centralised-air-conditioning</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/solutions/cassette-air-conditioning</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/solutions/ducted-air-conditioning</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/solutions/tower-air-conditioning</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/solutions/chiller-systems</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/mep</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/projects</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/amc</loc></url>
+  <url><loc>https://REPLACE-WITH-CONFIRMED-DOMAIN/contact</loc></url>
+</urlset>
