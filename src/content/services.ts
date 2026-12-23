@@ -619,33 +619,3 @@ export const additionalServices = [
     ],
   },
 ] as const
-
-export const cutawayPoints = [
-  {
-    id: "outdoor",
-    title: "Outdoor unit",
-    text: "Outdoor equipment rejects heat from the refrigerant circuit. Its location depends on structure, airflow, noise and access for service.",
-  },
-  {
-    id: "indoor",
-    title: "Indoor unit",
-    text: "Indoor units deliver conditioned air to the rooms. The form — cassette, ducted, tower or another type — follows the interior and the ceiling.",
-  },
-  {
-    id: "ducts",
-    title: "Air ducts",
-    text: "Ductwork carries supply and return air. Routes are planned around the structure, the ceiling void and the other services.",
-  },
-  {
-    id: "chiller",
-    title: "Chiller",
-    text: "A chiller produces chilled water for larger buildings. Pumps move that water to air-handling or fan-coil equipment.",
-  },
-  {
-    id: "airflow",
-    title: "Airflow",
-    text: "Supply air is delivered to the occupied space and returned to the system. Direction and volume are set in the design, not guessed on site.",
-  },
-] as const
-
-export type CutawayId = (typeof cutawayPoints)[number]["id"]

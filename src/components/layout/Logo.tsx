@@ -1,12 +1,18 @@
 import { Link } from "react-router-dom"
+import logoUrl from "../../../logo.jpeg"
 
 export function Logo({ light = true }: { light?: boolean }) {
   return (
-    <Link to="/" className="flex flex-col leading-none" aria-label="OLOID TECHNO SOLUTIONS home">
-      <span className={`font-display text-[15px] font-semibold tracking-[0.22em] ${light ? "text-ivory" : "text-navy"}`}>
-        OLOID
-      </span>
-      <span className="mt-1 text-[9px] tracking-[0.18em] text-gold">TECHNO SOLUTIONS</span>
+    <Link
+      to="/"
+      className="block w-[118px] shrink-0 leading-none"
+      aria-label="OLOID TECHNO SOLUTIONS home"
+    >
+      <img
+        src={logoUrl}
+        alt="OLOID Techno Solutions Private Limited"
+        className={`h-12 w-full object-contain ${light ? "" : "mix-blend-multiply"}`}
+      />
     </Link>
   )
 }

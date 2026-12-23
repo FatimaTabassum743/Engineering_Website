@@ -1,8 +1,7 @@
-import { useState } from "react"
 import { motion, useReducedMotion } from "framer-motion"
 import { ArrowRight, Building2, Check, Layers3, ShieldCheck, Wrench } from "lucide-react"
 import { Link } from "react-router-dom"
-import { additionalServices, cutawayPoints, hvacServices, type CutawayId } from "../content/services"
+import { additionalServices, hvacServices } from "../content/services"
 import {
   amcItems,
   highlights,
@@ -33,7 +32,6 @@ export default function HomePage() {
       <Hero />
       <TrustSection />
       <SolutionsSection />
-      <CutawaySection />
       <AdditionalServices />
       <ProjectsSection />
       <ProcessSection />
@@ -139,57 +137,6 @@ function SolutionsSection() {
               </Link>
             </Reveal>
           ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
-function CutawaySection() {
-  const [active, setActive] = useState<CutawayId>("outdoor")
-  const selected = cutawayPoints.find((point) => point.id === active)!
-  return (
-    <section className="overflow-hidden bg-navy py-20 text-ivory md:py-28">
-      <div className="mx-auto max-w-[1180px] px-5 md:px-8">
-        <Reveal><SectionHeading eyebrow="Interactive system view" title="Explore the Engineering Behind Comfort." light /></Reveal>
-        <div className="mt-12 grid gap-8 lg:grid-cols-[1fr_340px] lg:items-center">
-          <div className="cutaway relative h-[420px] overflow-hidden border border-ivory/10 bg-midnight md:h-[520px]" role="img" aria-label="Technical HVAC system cutaway">
-            <div className="absolute inset-[10%] border border-ivory/15">
-              <div className="absolute top-0 left-0 h-full w-[10%] border-r border-ivory/10" />
-              <div className="absolute bottom-0 left-[10%] h-[14%] w-[90%] border-t border-ivory/10" />
-              <div className="absolute top-[22%] left-[18%] h-[32%] w-[46%] border border-gold/25" />
-              <div className="airflow absolute top-[34%] left-[25%] h-px w-[58%]" />
-            </div>
-            <div className="absolute bottom-[14%] left-[9%] h-24 w-32 border border-gold/50 bg-navy" />
-            <div className="absolute right-[14%] bottom-[12%] h-28 w-40 border border-ivory/25 bg-navy" />
-            <div className="absolute top-[17%] right-[26%] h-14 w-44 border border-ivory/25 bg-navy" />
-            {cutawayPoints.map((point, index) => (
-              <button
-                key={point.id}
-                type="button"
-                onClick={() => setActive(point.id)}
-                className={`absolute flex h-9 w-9 items-center justify-center rounded-full border text-xs font-semibold transition ${active === point.id ? "border-gold bg-gold text-midnight" : "border-ivory/40 bg-midnight text-ivory"}`}
-                style={{ left: `${20 + index * 15}%`, top: `${38 + (index % 3) * 14}%` }}
-                aria-label={`Show ${point.title}`}
-              >
-                {index + 1}
-              </button>
-            ))}
-          </div>
-          <Reveal>
-            <div className="border-l border-gold pl-6">
-              <p className="text-[10px] tracking-[0.2em] text-gold uppercase">Selected component</p>
-              <h3 className="mt-3 font-display text-2xl font-semibold">{selected.title}</h3>
-              <p className="mt-4 text-sm leading-[1.8] text-ivory/72">{selected.text}</p>
-              <div className="mt-8 space-y-2">
-                {cutawayPoints.map((point) => (
-                  <button key={point.id} type="button" onClick={() => setActive(point.id)} className={`block w-full border-b py-3 text-left text-xs uppercase tracking-[0.12em] ${active === point.id ? "border-gold text-gold" : "border-ivory/10 text-ivory/55"}`}>
-                    {point.title}
-                  </button>
-                ))}
-              </div>
-            </div>
-          </Reveal>
         </div>
       </div>
     </section>
