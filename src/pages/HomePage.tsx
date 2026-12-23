@@ -11,7 +11,6 @@ import {
   reasons,
   values,
   VISION,
-  whatsappUrl,
 } from "../content/site"
 import { projects } from "../content/projects"
 import { Button } from "../components/ui/Button"
@@ -21,7 +20,6 @@ import { SectionHeading } from "../components/ui/SectionHeading"
 import { Seo } from "../components/seo/Seo"
 
 export default function HomePage() {
-  const reduce = useReducedMotion()
   return (
     <>
       <Seo
